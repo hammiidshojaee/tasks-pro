@@ -15,98 +15,119 @@ Tasks Pro helps teams organize their work, manage tasks, collaborate with member
 ### Team Management
 ![Tasks Pro Team Management](screenshots/team-management.png)
 
-## Features
+Features
 
-- **User Authentication** — Secure registration and login.
-- **Team Management** — Create and manage teams.
-- **Team Invitations** — Invite users to join teams.
-- **Role Management** — Support for team owners and members.
-- **Task Management** — Create, edit, delete, and organize tasks.
-- **Task Assignment** — Assign tasks to team members.
-- **Task Status Tracking** — Track task progress and status.
-- **Task Filtering & Search** — Find tasks using search and status filters.
-- **Access Control** — Role-based permissions for team and task operations.
-- **Responsive UI** — Modern interface designed for desktop and mobile devices.
+User Authentication — Secure registration and login.
 
-## Tech Stack
+Team Management — Create and manage teams.
 
-- **Backend:** PHP 8.3, Laravel 13
-- **Database:** MySQL
-- **Frontend:** Blade, Tailwind CSS 4, JavaScript
-- **Build Tool:** Vite
-- **Authentication:** Laravel Fortify
+Team Invitations — Invite users to join teams.
 
-## Installation
+Role Management — Support for team owners and members.
 
-### Requirements
+Task Management — Create, edit, delete, and organize tasks.
 
-- PHP 8.3 or higher
-- Composer
-- Node.js and npm
-- MySQL
+Task Assignment — Assign tasks to team members.
 
-### Setup
+Task Status Tracking — Track task progress and status.
 
-1. Clone the repository:
+Task Filtering & Search — Find tasks using search and status filters.
 
-```bash
+Access Control — Role-based permissions for team and task operations.
+
+Responsive UI — Modern interface designed for desktop and mobile devices.
+
+Tech Stack
+
+Backend: PHP 8.3, Laravel 13
+
+Database: MySQL
+
+Frontend: Blade, Tailwind CSS 4, JavaScript
+
+Build Tool: Vite
+
+Authentication: Laravel Fortify
+
+Requirements
+
+PHP 8.3 or higher
+
+Composer
+
+Node.js and npm
+
+MySQL
+
+Installation
+
+1. Clone the repository
+
 git clone https://github.com/hammiidshojaee/tasks-pro.git
 cd tasks-pro
-```
 
-2. Install PHP dependencies:
+2. Install PHP dependencies
 
-```bash
 composer install
-```
 
-3. Create your environment file:
+3. Create your environment file
 
-```bash
+On macOS or Linux:
+
 cp .env.example .env
-```
 
-4. Generate the application key:
+On Windows Command Prompt:
 
-```bash
+copy .env.example .env
+
+4. Generate the application key
+
 php artisan key:generate
-```
 
-5. Configure your database credentials in the `.env` file.
+5. Configure the database
 
-6. Run database migrations:
+Update your database credentials in the .env file.
 
-```bash
-php artisan migrate
-```
+Example MySQL configuration:
 
-7. Install frontend dependencies:
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=tasks_pro
+DB_USERNAME=root
+DB_PASSWORD=
 
-```bash
+Make sure the MySQL database exists before continuing.
+
+6. Install frontend dependencies
+
 npm install
-```
 
-8. Build frontend assets:
+7. Build frontend assets
 
-```bash
 npm run build
-```
 
-9. Start the development server:
+8. Run database migrations
 
-```bash
+php artisan migrate
+
+9. Start the development server
+
 php artisan serve
-```
 
 The application will be available at:
 
-`http://127.0.0.1:8000`
+http://127.0.0.1:8000
 
-## Project Purpose
+For frontend development with hot reloading, run:
+
+npm run dev
+
+Project Purpose
 
 Tasks Pro was developed as a practical full-stack web application to demonstrate team collaboration, task management, authentication, authorization, and modern Laravel development practices.
 
-## Copyright
+Copyright
 
 Copyright (c) 2026 Hamid Shojaee. All Rights Reserved.
 

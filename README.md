@@ -132,6 +132,25 @@ For frontend development with hot reloading, run the following command in a sepa
 npm run dev
 ```
 
+## Email Configuration
+
+To enable email notifications and team invitations, configure your mail settings in the `.env` file.
+
+Example SMTP configuration:
+
+```dotenv
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.example.com
+MAIL_PORT=587
+MAIL_USERNAME=your-email@example.com
+MAIL_PASSWORD=your-email-password
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=your-email@example.com
+MAIL_FROM_NAME="${APP_NAME}"
+```
+
+Replace the example values with your actual SMTP provider credentials.
+
 ## Project Purpose
 
 Tasks Pro was developed as a practical full-stack web application to demonstrate team collaboration, task management, authentication, authorization, and modern Laravel development practices.

@@ -7,127 +7,136 @@ Tasks Pro helps teams organize their work, manage tasks, collaborate with member
 ## Screenshots
 
 ### Landing Page
+
 ![Tasks Pro Landing Page](screenshots/landing-page.png)
 
 ### Dashboard
+
 ![Tasks Pro Dashboard](screenshots/dashboard.png)
 
 ### Team Management
+
 ![Tasks Pro Team Management](screenshots/team-management.png)
 
-Features
+## Features
 
-User Authentication — Secure registration and login.
+- **User Authentication** — Secure registration and login.
+- **Team Management** — Create and manage teams.
+- **Team Invitations** — Invite users to join teams.
+- **Role Management** — Support for team owners and members.
+- **Task Management** — Create, edit, delete, and organize tasks.
+- **Task Assignment** — Assign tasks to team members.
+- **Task Status Tracking** — Track task progress and status.
+- **Task Filtering & Search** — Find tasks using search and status filters.
+- **Access Control** — Role-based permissions for team and task operations.
+- **Responsive UI** — Modern interface designed for desktop and mobile devices.
 
-Team Management — Create and manage teams.
+## Tech Stack
 
-Team Invitations — Invite users to join teams.
+- **Backend:** PHP 8.3, Laravel 13
+- **Database:** MySQL
+- **Frontend:** Blade, Tailwind CSS 4, JavaScript
+- **Build Tool:** Vite
+- **Authentication:** Laravel Fortify
 
-Role Management — Support for team owners and members.
+## Requirements
 
-Task Management — Create, edit, delete, and organize tasks.
+- PHP 8.3 or higher
+- Composer
+- Node.js and npm
+- MySQL
 
-Task Assignment — Assign tasks to team members.
+## Installation
 
-Task Status Tracking — Track task progress and status.
+### 1. Clone the repository
 
-Task Filtering & Search — Find tasks using search and status filters.
-
-Access Control — Role-based permissions for team and task operations.
-
-Responsive UI — Modern interface designed for desktop and mobile devices.
-
-Tech Stack
-
-Backend: PHP 8.3, Laravel 13
-
-Database: MySQL
-
-Frontend: Blade, Tailwind CSS 4, JavaScript
-
-Build Tool: Vite
-
-Authentication: Laravel Fortify
-
-Requirements
-
-PHP 8.3 or higher
-
-Composer
-
-Node.js and npm
-
-MySQL
-
-Installation
-
-1. Clone the repository
-
+```bash
 git clone https://github.com/hammiidshojaee/tasks-pro.git
 cd tasks-pro
+```
 
-2. Install PHP dependencies
+### 2. Install PHP dependencies
 
+```bash
 composer install
+```
 
-3. Create your environment file
+### 3. Create your environment file
 
 On macOS or Linux:
 
+```bash
 cp .env.example .env
+```
 
 On Windows Command Prompt:
 
+```cmd
 copy .env.example .env
+```
 
-4. Generate the application key
+### 4. Generate the application key
 
+```bash
 php artisan key:generate
+```
 
-5. Configure the database
+### 5. Configure the database
 
-Update your database credentials in the .env file.
+Update your database credentials in the `.env` file.
 
 Example MySQL configuration:
 
+```dotenv
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=tasks_pro
+DB_DATABASE=upwork_practice
 DB_USERNAME=root
 DB_PASSWORD=
+```
 
 Make sure the MySQL database exists before continuing.
 
-6. Install frontend dependencies
+### 6. Install frontend dependencies
 
+```bash
 npm install
+```
 
-7. Build frontend assets
+### 7. Build frontend assets
 
+```bash
 npm run build
+```
 
-8. Run database migrations
+### 8. Run database migrations
 
+```bash
 php artisan migrate
+```
 
-9. Start the development server
+### 9. Start the development server
 
+```bash
 php artisan serve
+```
 
 The application will be available at:
 
 http://127.0.0.1:8000
 
-For frontend development with hot reloading, run:
+For frontend development with hot reloading, run the following command in a separate terminal:
 
+```bash
 npm run dev
+```
 
-Project Purpose
+## Project Purpose
 
 Tasks Pro was developed as a practical full-stack web application to demonstrate team collaboration, task management, authentication, authorization, and modern Laravel development practices.
 
-Copyright
+## Copyright
 
 Copyright (c) 2026 Hamid Shojaee. All Rights Reserved.
 

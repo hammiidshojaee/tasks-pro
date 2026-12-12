@@ -2,11 +2,18 @@
 
 A modern team-based task management application built with Laravel.
 
-## Dashboard Preview
+Tasks Pro helps teams organize their work, manage tasks, collaborate with members, and track progress through a clean and responsive interface.
 
+## Screenshots
+
+### Landing Page
+![Tasks Pro Landing Page](screenshots/landing-page.png)
+
+### Dashboard
 ![Tasks Pro Dashboard](screenshots/dashboard.png)
 
-Tasks Pro helps teams organize their work, manage tasks, collaborate with members, and track progress through a clean and responsive interface.
+### Team Management
+![Tasks Pro Team Management](screenshots/team-management.png)
 
 ## Features
 
